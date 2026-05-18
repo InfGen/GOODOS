@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Display
+Exec=lxrandr
+Icon=preferences-desktop-display

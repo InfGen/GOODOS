@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Command Prompt
+Exec=xterm -bg black -fg "#33ff33" -fa "DejaVu Sans Mono" -fs 11 -title "AIOS Command Prompt" -e "bash --rcfile ~/.bashrc"
+Icon=utilities-terminal

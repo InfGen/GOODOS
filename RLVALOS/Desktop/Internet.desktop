@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Internet Settings
+Exec=python3 /home/user/AIOS/aios_internet_settings.py
+Icon=network-wired
+Categories=Settings;Network;
